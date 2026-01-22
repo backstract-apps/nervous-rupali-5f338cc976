@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nervous-rupali-5f338cc976-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: nervous-rupali-5f338cc976
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
